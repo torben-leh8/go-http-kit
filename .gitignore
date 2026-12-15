@@ -1,0 +1,7 @@
+# local ignores - torben-leh8
+.idea/
+.env.*.local
+Thumbs.db
+build/
+bin/
+*.test
